@@ -556,6 +556,8 @@ If you know a project that would fall into my weird criteria, feel free to sugge
 
 [<img src="https://icon.horse/icon/github.com" height="20px" align="center"/>/K3V1991/Disable-Firefox-Telemetry](https://github.com/K3V1991/Disable-Firefox-Telemetry-and-Data-Collection) - Guide to disable Firefox Telemetry/Data collection
 
+[<img src="https://icon.horse/icon/github.com" height="20px" align="center"/>/khasky/emojery](https://github.com/khasky/emojery) - Emoji reactions beside the Like, Star and vote buttons on supported websites
+
 
 ## Download Managers/Torrenters
 [<img src="https://icon.horse/icon/github.com" height="20px" align="center"/>/qbittorrent/qBittorent](https://github.com/qbittorrent/qBittorrent) - Torrent client
