@@ -981,6 +981,8 @@ If you know a project that would fall into my weird criteria, feel free to sugge
 
 [<img src="https://icon.horse/icon/github.com" height="20px" align="center"/>/wozniakpawel/PairPods](https://github.com/wozniakpawel/PairPods) - Share audio between Bluetooth devices
 
+[<img src="https://icon.horse/icon/github.com" height="20px" align="center"/>/conrader/plainsay](https://github.com/conrader/plainsay) - On-device macOS menu bar dictation app (WhisperKit & Parakeet)
+
 ## Linux
 [<img src="https://icon.horse/icon/github.com" height="20px" align="center"/>/ChrisTitusTech/linutil](https://github.com/ChrisTitusTech/linutil) - Linux toolbox and utilities
 
